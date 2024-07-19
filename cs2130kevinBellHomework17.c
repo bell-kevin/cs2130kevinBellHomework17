@@ -1,3 +1,13 @@
+/*
+ * Kevin Bell
+ * Program - Relations: Properties and Closures
+ * CS 2130
+ * Dr. Mark Huson
+ * File: cs2130kevinBellHomework17.c
+ * This program performs various operations on relations represented as Boolean matrices.
+ */
+
+
 #include <stdio.h>
 #include <stdbool.h>
 
